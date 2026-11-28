@@ -1,0 +1,6 @@
+{
+  "name": "EchoBeat",
+  "description": "Professional AMOLED dual-deck DJ mixer console with real-time PCM audio engine, BPM beat sync, stem separation, AI Auto DJ, 10-band EQ, audio FX, and recording studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
